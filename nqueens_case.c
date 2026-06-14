@@ -38,7 +38,7 @@ int countSolutions(int n) {
 }
 
 void analysis() {
-    int sz[]={4,6,8,10,12,14}, N=6;
+    int sz[]={4,6,8,10}, N=4;
     printf("N-Queens - Time Analysis (avg of %d runs)\n\n", ITER);
     printf("%-6s | %-12s | %-12s\n","N","Time(ms)","Solutions");
     printf("-------|--------------|-------------\n");
