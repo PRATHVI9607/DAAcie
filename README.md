@@ -43,17 +43,17 @@ curl -o myfile.c https://raw.githubusercontent.com/PRATHVI9607/DAAcie/main/dijks
 
 ## Available programs
 
-| File                | Algorithm                          |
-|---------------------|------------------------------------|
-| `dijkstra.c`        | Dijkstra's shortest path           |
-| `floydwarshall.c`   | Floyd–Warshall all-pairs shortest path |
-| `heapsort.c`        | Heap Sort                          |
-| `horspool.c`        | Horspool's string matching         |
-| `knapsack.c`        | 0/1 Knapsack (dynamic programming) |
-| `mergesort.c`       | Merge Sort                         |
-| `nqueens.c`         | N-Queens (backtracking)            |
-| `prim.c`            | Prim's minimum spanning tree       |
-| `toposort.c`        | Topological Sort                   |
+| File                | Algorithm                          | Time Complexity |
+|---------------------|------------------------------------|-----------------|
+| `dijkstra.c`        | Dijkstra's shortest path           | O(V²) (adjacency matrix) |
+| `floydwarshall.c`   | Floyd–Warshall all-pairs shortest path | O(V³)       |
+| `heapsort.c`        | Heap Sort                          | O(n log n)      |
+| `horspool.c`        | Horspool's string matching         | O(nm) worst, O(n) average |
+| `knapsack.c`        | 0/1 Knapsack (dynamic programming) | O(nW)           |
+| `mergesort.c`       | Merge Sort                         | O(n log n)      |
+| `nqueens.c`         | N-Queens (backtracking)            | O(n!)           |
+| `prim.c`            | Prim's minimum spanning tree       | O(V²) (adjacency matrix) |
+| `toposort.c`        | Topological Sort                   | O(V + E)        |
 
 Files ending in `_imp.c` are the shorter/simplified ("important") versions of
 the same programs.
